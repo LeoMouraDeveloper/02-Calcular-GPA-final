@@ -1,0 +1,14 @@
+E:\C#\CsharpProjects\02-Calcular-GPA-final\bin\Debug\net8.0\02-Calcular-GPA-final.exe
+E:\C#\CsharpProjects\02-Calcular-GPA-final\bin\Debug\net8.0\02-Calcular-GPA-final.deps.json
+E:\C#\CsharpProjects\02-Calcular-GPA-final\bin\Debug\net8.0\02-Calcular-GPA-final.runtimeconfig.json
+E:\C#\CsharpProjects\02-Calcular-GPA-final\bin\Debug\net8.0\02-Calcular-GPA-final.dll
+E:\C#\CsharpProjects\02-Calcular-GPA-final\bin\Debug\net8.0\02-Calcular-GPA-final.pdb
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.AssemblyInfoInputs.cache
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.AssemblyInfo.cs
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.csproj.CoreCompileInputs.cache
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.dll
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\refint\02-Calcular-GPA-final.dll
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.pdb
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\02-Calcular-GPA-final.genruntimeconfig.cache
+E:\C#\CsharpProjects\02-Calcular-GPA-final\obj\Debug\net8.0\ref\02-Calcular-GPA-final.dll
